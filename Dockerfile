@@ -6,4 +6,4 @@ COPY target/dockerapp.jar /usr/app/
 
 EXPOSE 9095
 
-ENTRYPOINT "java -jar dockerapp.jar"
+ENTRYPOINT java -jar dockerapp.jar
